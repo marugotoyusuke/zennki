@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>前期最終日 振り返り・まとめ問題</title>
+  <meta name="description" content="C言語の前期学習範囲を振り返るためのまとめ問題。基本文法から総合問題まで、授業最終日に使える確認教材です。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ページ先頭へ">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>KAMIYAMA<br>MARUGOTO<br>KOSEN</span>
+    </a>
+    <nav class="top-nav" aria-label="ページ内ナビゲーション">
+      <a href="#about">概要</a>
+      <a href="#problems">問題</a>
+      <a href="#usage">使い方</a>
+      <a href="./前期最終日_振り返りまとめ問題.md">Markdown</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">C LANGUAGE REVIEW / FINAL DAY</p>
+        <h1 id="page-title">前期最終日<br>振り返り・まとめ問題</h1>
+        <p class="lead"><code>01</code> から <code>17</code> までの学習範囲を、短い確認問題と総合問題で振り返る教材です。条件分岐、繰り返し、配列、文字列、関数、switch、乱数、n進数までを授業内で確認できます。</p>
+      </div>
+      <div class="hero-panel" aria-label="問題数">
+        <span>REVIEW</span>
+        <strong>11</strong>
+        <small>PROBLEMS</small>
+      </div>
+    </section>
+
+    <section class="overview" id="about" aria-label="学習範囲">
+      <div class="section-heading">
+        <p>SCOPE</p>
+        <h2>前期の要点を一通り確認する</h2>
+      </div>
+      <ul class="stats-grid">
+        <li><span>基本文法</span><strong>4</strong><small>表示・計算・条件分岐・繰り返し</small></li>
+        <li><span>配列と関数</span><strong>3</strong><small>配列・文字列・戻り値</small></li>
+        <li><span>応用要素</span><strong>3</strong><small>switch・乱数・n進数</small></li>
+        <li><span>総合問題</span><strong>1</strong><small>メニュー付き成績管理</small></li>
+      </ul>
+    </section>
+
+    <section class="usage" id="usage" aria-labelledby="usage-title">
+      <div class="section-heading">
+        <p>HOW TO USE</p>
+        <h2 id="usage-title">使い方</h2>
+      </div>
+      <ol>
+        <li>各問題は <code>review01.c</code> のようなファイル名で作成する。</li>
+        <li>コンパイル例: <code>gcc review01.c -o review01</code></li>
+        <li>実行例: <code>./review01</code></li>
+        <li>解答例は各カードの「解答例を開く」から確認する。</li>
+      </ol>
+    </section>
+
+    <section class="workspace" id="problems" aria-labelledby="problems-title">
+      <aside class="control-panel">
+        <div>
+          <p class="panel-label">PROGRESS</p>
+          <strong><span id="done-count">0</span> / 11</strong>
+          <progress id="progress" value="0" max="11"></progress>
+        </div>
+        <div>
+          <label class="panel-label" for="search">SEARCH</label>
+          <input id="search" type="search" placeholder="例: 配列, 関数, n進数">
+        </div>
+        <div class="filters" aria-label="カテゴリで絞り込み">
+          <button class="filter-button active" type="button" data-filter="all"><span>すべて</span><small>11問</small></button>
+          <button class="filter-button" type="button" data-filter="基本文法"><span>基本文法</span><small>問1-4</small></button>
+          <button class="filter-button" type="button" data-filter="配列・関数"><span>配列・関数</span><small>問5-7</small></button>
+          <button class="filter-button" type="button" data-filter="応用要素"><span>応用要素</span><small>問8-10</small></button>
+          <button class="filter-button" type="button" data-filter="総合問題"><span>総合問題</span><small>問11</small></button>
+        </div>
+      </aside>
+
+      <div class="problem-area">
+        <div class="section-heading">
+          <p>PROBLEMS</p>
+          <h2 id="problems-title">まとめ問題</h2>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card" id="review-01" data-group="基本文法" data-search="問1 表示結果 整数 小数 商 余り キャスト 基本文法">
+            <div class="problem-meta"><span class="problem-number">問1</span><span class="problem-group">基本文法</span></div>
+            <h3>表示結果</h3>
+            <p>次のプログラムの表示結果を書きなさい。</p>
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int x = 17;
+    int y = 5;
+
+    printf("%d\n", x / y);
+    printf("%d\n", x % y);
+    printf("%.2f\n", (float)x / y);
+
+    return 0;
+}</code></pre>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>3
+2
+3.40</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="01"><span>完了</span></label><a href="#review-01" aria-label="問1へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-02" data-group="基本文法" data-search="問2 条件分岐 if else 成績 score S A B C 再挑戦 基本文法">
+            <div class="problem-meta"><span class="problem-number">問2</span><span class="problem-group">基本文法</span></div>
+            <h3>条件分岐</h3>
+            <p>整数 <code>score</code> を入力し、90点以上は <code>S</code>、80点以上は <code>A</code>、70点以上は <code>B</code>、60点以上は <code>C</code>、60点未満は <code>再挑戦</code> と表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int score;
+
+    printf("score=");
+    scanf("%d", &amp;score);
+
+    if (score &gt;= 90) {
+        printf("S\n");
+    } else if (score &gt;= 80) {
+        printf("A\n");
+    } else if (score &gt;= 70) {
+        printf("B\n");
+    } else if (score &gt;= 60) {
+        printf("C\n");
+    } else {
+        printf("再挑戦\n");
+    }
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="02"><span>完了</span></label><a href="#review-02" aria-label="問2へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-03" data-group="基本文法" data-search="問3 繰り返し for while 合計 1からnまで 基本文法">
+            <div class="problem-meta"><span class="problem-number">問3</span><span class="problem-group">基本文法</span></div>
+            <h3>1からnまでの合計</h3>
+            <p>整数 <code>n</code> を入力し、1から <code>n</code> までの合計を表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    int sum = 0;
+
+    printf("n=");
+    scanf("%d", &amp;n);
+
+    for (int i = 1; i &lt;= n; i++) {
+        sum += i;
+    }
+
+    printf("合計=%d\n", sum);
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="03"><span>完了</span></label><a href="#review-03" aria-label="問3へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-04" data-group="基本文法" data-search="問4 二重ループ for 星 三角形 図形 基本文法">
+            <div class="problem-meta"><span class="problem-number">問4</span><span class="problem-group">基本文法</span></div>
+            <h3>三角形を表示</h3>
+            <p>整数 <code>n</code> を入力し、1行目に <code>*</code>、2行目に <code>**</code> のように、<code>n</code> 行の三角形を表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+
+    printf("n=");
+    scanf("%d", &amp;n);
+
+    for (int i = 1; i &lt;= n; i++) {
+        for (int j = 1; j &lt;= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="04"><span>完了</span></label><a href="#review-04" aria-label="問4へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-05" data-group="配列・関数" data-search="問5 配列 点数 合計 平均 最高点 score 配列・関数">
+            <div class="problem-meta"><span class="problem-number">問5</span><span class="problem-group">配列・関数</span></div>
+            <h3>5人分の点数</h3>
+            <p>5人分の点数を入力し、合計、平均、最高点を表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int score[5];
+    int sum = 0;
+    int max;
+
+    for (int i = 0; i &lt; 5; i++) {
+        printf("%d人目=", i + 1);
+        scanf("%d", &amp;score[i]);
+        sum += score[i];
+    }
+
+    max = score[0];
+    for (int i = 1; i &lt; 5; i++) {
+        if (score[i] &gt; max) {
+            max = score[i];
+        }
+    }
+
+    printf("合計=%d\n", sum);
+    printf("平均=%.1f\n", sum / 5.0);
+    printf("最高点=%d\n", max);
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="05"><span>完了</span></label><a href="#review-05" aria-label="問5へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-06" data-group="配列・関数" data-search="問6 文字列 char 配列 a カウント 配列・関数">
+            <div class="problem-meta"><span class="problem-number">問6</span><span class="problem-group">配列・関数</span></div>
+            <h3>文字 a の数</h3>
+            <p>20文字以内の文字列を1つ入力し、その中に文字 <code>a</code> が何個あるか数えるプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char str[21];
+    int count = 0;
+
+    printf("文字列=");
+    scanf("%20s", str);
+
+    for (int i = 0; str[i] != '\0'; i++) {
+        if (str[i] == 'a') {
+            count++;
+        }
+    }
+
+    printf("aの数=%d\n", count);
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="06"><span>完了</span></label><a href="#review-06" aria-label="問6へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-07" data-group="配列・関数" data-search="問7 関数 最大値 max3 引数 戻り値 配列・関数">
+            <div class="problem-meta"><span class="problem-number">問7</span><span class="problem-group">配列・関数</span></div>
+            <h3>最大値を返す関数</h3>
+            <p>3つの整数を受け取り、最大値を返す関数 <code>int max3(int a, int b, int c);</code> を作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int max3(int a, int b, int c)
+{
+    int max = a;
+
+    if (b &gt; max) {
+        max = b;
+    }
+    if (c &gt; max) {
+        max = c;
+    }
+
+    return max;
+}
+
+int main(void)
+{
+    int a, b, c;
+
+    printf("値1=");
+    scanf("%d", &amp;a);
+    printf("値2=");
+    scanf("%d", &amp;b);
+    printf("値3=");
+    scanf("%d", &amp;c);
+
+    printf("最大値=%d\n", max3(a, b, c));
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="07"><span>完了</span></label><a href="#review-07" aria-label="問7へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-08" data-group="応用要素" data-search="問8 switch 方向 上 右 下 左 入力エラー 応用要素">
+            <div class="problem-meta"><span class="problem-number">問8</span><span class="problem-group">応用要素</span></div>
+            <h3>switchで方向表示</h3>
+            <p>1〜4の整数を入力し、1なら <code>上</code>、2なら <code>右</code>、3なら <code>下</code>、4なら <code>左</code>、それ以外なら <code>入力エラー</code> と表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int direction;
+
+    printf("方向=");
+    scanf("%d", &amp;direction);
+
+    switch (direction) {
+    case 1:
+        printf("上\n");
+        break;
+    case 2:
+        printf("右\n");
+        break;
+    case 3:
+        printf("下\n");
+        break;
+    case 4:
+        printf("左\n");
+        break;
+    default:
+        printf("入力エラー\n");
+        break;
+    }
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="08"><span>完了</span></label><a href="#review-08" aria-label="問8へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-09" data-group="応用要素" data-search="問9 乱数 rand srand time サイコロ 6 回数 応用要素">
+            <div class="problem-meta"><span class="problem-number">問9</span><span class="problem-group">応用要素</span></div>
+            <h3>サイコロを10回振る</h3>
+            <p>1〜6のサイコロを10回振り、出た目を表示し、最後に6が出た回数を表示するプログラムを作りなさい。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;time.h&gt;
+
+int main(void)
+{
+    int dice;
+    int count = 0;
+
+    srand(time(NULL));
+
+    for (int i = 1; i &lt;= 10; i++) {
+        dice = rand() % 6 + 1;
+        printf("%d回目: %d\n", i, dice);
+
+        if (dice == 6) {
+            count++;
+        }
+    }
+
+    printf("6が出た回数=%d\n", count);
+
+    return 0;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="09"><span>完了</span></label><a href="#review-09" aria-label="問9へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card" id="review-10" data-group="応用要素" data-search="問10 n進数 2進数 10進数 16進数 変換 binary hex 応用要素">
+            <div class="problem-meta"><span class="problem-number">問10</span><span class="problem-group">応用要素</span></div>
+            <h3>n進数の変換</h3>
+            <p>次の変換をしなさい。<br>1. <code>0b101101</code> を10進数<br>2. <code>156</code> を2進数<br>3. <code>0x3A</code> を10進数<br>4. <code>0b11001010</code> を16進数<br>5. <code>255</code> を16進数</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>1. 45
+2. 0b10011100
+3. 58
+4. 0xCA
+5. 0xFF</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="10"><span>完了</span></label><a href="#review-10" aria-label="問10へのリンク">#</a></div>
+          </article>
+
+          <article class="problem-card wide-card" id="review-11" data-group="総合問題" data-search="問11 総合問題 成績管理 名前 点数 メニュー while switch 関数 平均 最高点 合格者">
+            <div class="problem-meta"><span class="problem-number">問11</span><span class="problem-group">総合問題</span></div>
+            <h3>ミニ成績管理プログラム</h3>
+            <p>3人分の名前と点数を入力する。その後、メニューを繰り返し表示し、番号に応じて処理を行うプログラムを作りなさい。メニューは <code>1: 全員の点数を表示</code>、<code>2: 平均点を表示</code>、<code>3: 最高点の人を表示</code>、<code>4: 合格者を表示</code>、<code>5: 終了</code> とする。</p>
+            <p>条件: 名前は20文字以内、60点以上を合格、メニューは <code>while (1)</code>、処理は <code>switch</code>、平均点を求める関数と最高点の人の番号を返す関数を作る。</p>
+            <details class="answer-box"><summary>解答例を開く</summary><pre><code>#include &lt;stdio.h&gt;
+
+float average(int score[], int size);
+int max_index(int score[], int size);
+
+int main(void)
+{
+    char name[3][21];
+    int score[3];
+    int menu;
+
+    for (int i = 0; i &lt; 3; i++) {
+        printf("%d人目の名前=", i + 1);
+        scanf("%20s", name[i]);
+        printf("%d人目の点数=", i + 1);
+        scanf("%d", &amp;score[i]);
+    }
+
+    while (1) {
+        printf("\n=== メニュー ===\n");
+        printf("1: 全員の点数を表示\n");
+        printf("2: 平均点を表示\n");
+        printf("3: 最高点の人を表示\n");
+        printf("4: 合格者を表示\n");
+        printf("5: 終了\n");
+        printf("番号=");
+        scanf("%d", &amp;menu);
+
+        switch (menu) {
+        case 1:
+            for (int i = 0; i &lt; 3; i++) {
+                printf("%s %d点\n", name[i], score[i]);
+            }
+            break;
+        case 2:
+            printf("平均点=%.1f\n", average(score, 3));
+            break;
+        case 3:
+        {
+            int index = max_index(score, 3);
+            printf("最高点: %s %d点\n", name[index], score[index]);
+            break;
+        }
+        case 4:
+            printf("合格者:\n");
+            for (int i = 0; i &lt; 3; i++) {
+                if (score[i] &gt;= 60) {
+                    printf("%s\n", name[i]);
+                }
+            }
+            break;
+        case 5:
+            printf("終了します\n");
+            return 0;
+        default:
+            printf("入力エラー\n");
+            break;
+        }
+    }
+}
+
+float average(int score[], int size)
+{
+    int sum = 0;
+
+    for (int i = 0; i &lt; size; i++) {
+        sum += score[i];
+    }
+
+    return (float)sum / size;
+}
+
+int max_index(int score[], int size)
+{
+    int index = 0;
+
+    for (int i = 1; i &lt; size; i++) {
+        if (score[i] &gt; score[index]) {
+            index = i;
+        }
+    }
+
+    return index;
+}</code></pre></details>
+            <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="11"><span>完了</span></label><a href="#review-11" aria-label="問11へのリンク">#</a></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>該当する問題がありません。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>前期最終日 振り返り・まとめ問題</span>
+    <span>C LANGUAGE REVIEW</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
